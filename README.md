@@ -71,3 +71,11 @@
 We take participation in our community as a harassment-free experience for everyone and we pledge to act in ways to contribute to an open, welcoming, diverse and inclusive community.
 
 If you have experienced or been made aware of unacceptable behaviour, please remember that you can report this. Read our [Code of Conduct](https://github.com/EddieHubCommunity/support/blob/main/CODE_OF_CONDUCT.md).
+
+## COMMUNITY VALUES
+
+EddieHub focuses on building inclusive and supportive open-source communities.
+Members are encouraged to collaborate, ask questions, share knowledge, and help
+others grow. Whether you are a beginner or an experienced developer, your
+contributions and interactions should follow the core values of respect,
+collaboration, and open communication.
